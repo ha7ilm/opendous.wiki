@@ -12,16 +12,16 @@ Questions or comments? Visit the [Opendous Google Group](http://groups.google.co
 
 # Upconverter in action with DVB Dongle #
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz-ADE_with_DVB_Dongle.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz-ADE_with_DVB_Dongle.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-100MHz-ADE_with_DVB_Dongle.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz-ADE_with_DVB_Dongle.jpg)
 
 
 # 125MHz Upconverter #
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-125MHz_Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_Picture.jpg)
 
 Only the [IF Output filter](http://code.google.com/p/opendous/wiki/Upconverter_Design_Details#125MHz_IF_Output_Band-pass_Filter) and [LO Filter](http://code.google.com/p/opendous/wiki/Upconverter_Design_Details#125MHz_LO_Band-pass_Filter) were updated compared to the previous version.
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_LO_and_OUT_BPFs.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_LO_and_OUT_BPFs.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-125MHz_LO_and_OUT_BPFs.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_LO_and_OUT_BPFs.jpg)
 
 The design files can be found in [SVN](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Upconverter/) or [downloaded as an archive](http://opendous.googlecode.com/files/Upconverter-125MHz-ADE_r2012-12-18.zip).
 
@@ -30,15 +30,15 @@ The design files can be found in [SVN](http://code.google.com/p/opendous/source/
 
 The 125MHz Upconverter has Upconversion Losses ([data](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Upconverter/Upconverter-125MHz_2560pts_50ms_Upconversion_Losses.s1p)) of approximately 10dB from 0.1MHz to 55.8MHz and 15dB from 45kHz to 64.5MHz ([data](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Upconverter/Upconverter-125MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.s1p)).  The [1dB compression point](http://www.minicircuits.com/app/AN00-009.pdf) is at +1dBm (this is the maximum input signal level before distortion occurs).
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_2560pts_50ms_Upconversion_Losses.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-125MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_2560pts_50ms_Upconversion_Losses.png)
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-125MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-125MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png)
 
 
 
 # 100MHz Upconverter #
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Picture.jpg)
 
 The design files can be found in [SVN](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Upconverter/) or [downloaded as an archive](http://opendous.googlecode.com/files/Upconverter-100MHz-ADE_Design_Files_Rev2012-09-02.zip).
 
@@ -46,16 +46,16 @@ The design files can be found in [SVN](http://code.google.com/p/opendous/source/
 
 The 100MHz Upconverter has Upconversion Losses ([data](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Upconverter/Upconverter-100MHz_2560pts_50ms_Upconversion_Losses.s1p)) of approximately 10dB from 0.1MHz to 48MHz and 15dB from 45kHz to 53.5MHz ([data](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Upconverter/Upconverter-100MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.s1p)).  The [1dB compression point](http://www.minicircuits.com/app/AN00-009.pdf) is at +1dBm (this is the maximum input signal level before distortion occurs).
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz_2560pts_50ms_Upconversion_Losses.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-100MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz_2560pts_50ms_Upconversion_Losses.png)
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter-100MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter-100MHz_0.001-1MHz_2560pts_50ms_Upconversion_Losses.png)
 
 
 # SDR Software Tuning Instructions #
 
 With your Upconverter input shorted or unconnected, tune your SDR software to several kHz above the Upconversion frequency (100.06MHz or 125.06MHz depending on version).  Note where the nearest peak is (other than 100.06MHz/125.06MHz where you will see the DC spike) in the FFT display.  This value takes into account any frequency offset from the Receiver/Demodulator.  Since the 25ppm 100MHz oscillator is likely more precise than the Receiver/Demodulator, subtract the Upconversion frequency from the value to get the Receiver/Demodulator offset (in the picture below it would be 100.0045-100=0.0045).  To tune to a [Shortwave band](http://en.wikipedia.org/wiki/Shortwave_bands) such as 9.5MHz, simply add 9.5 to 100 and subtract the offset (9.5 + 100 - 0.0045 = 109.4955).  With a high enough SDR sampling speed (0.5MSPS+) you will now be able to make out communication signals you can further tune to.
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Configuring_SDR_Software_Offset_Frequency.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Configuring_SDR_Software_Offset_Frequency.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Configuring_SDR_Software_Offset_Frequency.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Configuring_SDR_Software_Offset_Frequency.jpg)
 
 # Optional Noise Source #
 
@@ -66,7 +66,7 @@ See [Upconverter\_NoiseSource](Upconverter_NoiseSource.md) for more information.
 
 See the [Upconverter Enclosure Fabrication Instructions](Upconverter_Enclosure.md).
 
-![http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_HammondEnclosure-Complete.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_HammondEnclosure-Complete.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_HammondEnclosure-Complete.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_HammondEnclosure-Complete.jpg)
 
 
 # FAQ #

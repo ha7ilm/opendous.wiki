@@ -42,7 +42,7 @@ A@B:~/cycfx2prog-0.47/hello_world_ram$ gedit Makefile
 
 ```
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/X-Board_FX2_Programming.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/X-Board_FX2_Programming.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/X-Board_FX2_Programming.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/X-Board_FX2_Programming.jpg)
 
 You can now compile and run the examples.
 

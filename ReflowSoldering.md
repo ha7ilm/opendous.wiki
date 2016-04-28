@@ -18,29 +18,29 @@ Solder Paste contains various toxic and/or carcinogenic metals and chemicals.  W
 
 Create a [jig](http://en.wikipedia.org/wiki/Jig_(tool)) to hold your PCB and solder paste stencil in place.  Any piece of wood with edge guards made of PCB material will do.
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPaste_Rig.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPaste_Rig.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Reflow_SolderPaste_Rig.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPaste_Rig.jpg)
 
 Take your cut out [solder paste stencil](http://code.google.com/p/opendous/wiki/SolderPasteStencils) and affix it to the rig with tape.
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPaste_Rig_Stencil.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPaste_Rig_Stencil.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Reflow_SolderPaste_Rig_Stencil.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPaste_Rig_Stencil.jpg)
 
 Apply solder paste with a plastic plaster trowel.  Just make sure it has a flat and sharp/clean edge.  The result should be a PCB with solder paste on all the pads:
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPasted_Board.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPasted_Board.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Reflow_SolderPasted_Board.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_SolderPasted_Board.jpg)
 
 Now just place all the components using tweezers:
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Components_Mounted.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Components_Mounted.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Reflow_Components_Mounted.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Components_Mounted.jpg)
 
 # Reflow Soldering #
 
 Place your Reflow oven in a well ventilated area.  Outdoors is best but a garage will suffice.  On your oven's baking pan, place a piece of aluminum foil to prevent your PCB from soldering to the pan.  Paper can also be used but it creates smoke.
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Oven.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Oven.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Reflow_Oven.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Oven.jpg)
 
 Reflow your PCB.  A digital thermometer touching your PCB can be used to track progress.  Use the Reflow profile from one of your component's datasheets for temperature and time guidance.  With practice, you may be able to do this by eye.  You must be willing to lose a board or two if you do it this way.  I usually leave the board at 175F (80C) for about three to four minutes, followed by two minutes at 350 (180C), then ramp the heat to the oven's maximum and wait for reflow.  Once reflow occurs for all pads, I turn off the oven and wait 5 seconds.  I then open the door and after about 10 seconds I slide the pan part way out of the oven and let it cool down completely before cleaning.
 
-![http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Oven_Baking.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Oven_Baking.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Reflow_Oven_Baking.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Reflow_Oven_Baking.jpg)
 
 # Cleaning #
 
