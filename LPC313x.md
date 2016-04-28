@@ -6,4 +6,4 @@ The relevant [KiCAD](http://www.lis.inpg.fr/realise_au_lis/kicad/) design files 
 
 A PCB of this design can be purchased at cost through [BatchPCB](http://batchpcb.com/index.php/Products/44279).
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Abandoned_Designs/LPC313x-DIY/LPC313x-DIY_Picture_Small.jpg](http://opendous.googlecode.com/svn/trunk/Abandoned_Designs/LPC313x-DIY/LPC313x-DIY_Picture_Small.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Abandoned_Designs/LPC313x-DIY/LPC313x-DIY_Picture_Small.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Abandoned_Designs/LPC313x-DIY/LPC313x-DIY_Picture_Small.jpg)

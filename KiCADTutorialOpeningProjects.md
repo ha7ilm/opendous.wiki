@@ -8,27 +8,27 @@ Under Windows, run `KiCAD.exe` through the shortcut created on your desktop or i
 
 Under Linux, the shortcut will be under **Applications** -> **Programming** -> **kicad**.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_Main.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Start_Main.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_Main.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_Main.jpg)
 
 Click **File**, then **Open**, then find your project's `.pro` KiCAD Project File and click **Open**.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-01.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-01.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-01.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-01.jpg)
 
 Click the **Eeschema** button to start the schematic editor.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_EEschema2.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Start_EEschema2.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_EEschema2.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_EEschema2.jpg)
 
 While in the Schematic Editor, use your mouse wheel to zoom in and out to view the schematic.  KiCAD is heavily reliant on a wheel mouse.  Zooming is critical to using KiCAD.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_EEschema_Example.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_EEschema_Example.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_EEschema_Example.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_EEschema_Example.jpg)
 
 To start the PCB editor, you can click the **PCBnew** button in either **Eeschema**, the Schematic Editor, or through the main KiCAD program.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-02.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-02.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-02.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-02.jpg)
 
 While in the Layout Editor, **PCBnew**, use your mouse wheel to zoom in and out to view the layout.  Once again, KiCAD is heavily reliant on a wheel mouse.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_PCBnew_Example2.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_PCBnew_Example2.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_PCBnew_Example2.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_PCBnew_Example2.jpg)
 
 ## Next ##
 

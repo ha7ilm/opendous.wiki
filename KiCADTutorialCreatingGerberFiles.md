@@ -6,19 +6,19 @@ After finishing your project you must set up KiCAD to produce well-defined [Gerb
 
 Open your PCB layout in PCBNew:
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_PCBnew.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Start_PCBnew.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_PCBnew.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_PCBnew.jpg)
 
 Select _Tracks and Vias_ from the _Dimensions Menu_
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-15.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-15.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-15.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-15.jpg)
 
 Now change the **Mask Clearance** from `0.0100` to `0.0001` and click _OK_.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-16.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-16.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-16.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-16.jpg)
 
 Now create the Gerber files.  Select _Plot_ from the _File_ menu.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-03.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-03.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-03.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-03.jpg)
 
 Select all the layers you want to plot.  Here is an example list of the layers needed by one PCB manufacturer, [GoldPhoenixPCB](http://www.goldphoenixpcb.biz/special_price.php):
 
@@ -32,44 +32,44 @@ Select all the layers you want to plot.  Here is an example list of the layers n
 | Mask\_Cmp            | Top Solder Resist      | `.GTS`               | `.RES`                       |
 | Edges\_Pcb           | Edges                  | N/A                  | `.GBR`                       |
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-04.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-04.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-04.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-04.jpg)
 
 Click _Plot_ to create the selected layers in the same directory as your project files.  Note that KiCAD creates all Gerber files with the extension `.pho`.  Depending on your PCB manufacturer, this may be acceptable or you may need to rename all files.
 
 Now click the _Generate Drill File_ button to create the drill file.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-05.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-05.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-05.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-05.jpg)
 
 Your PCB fabricator may have specific requirements for these settings.  The options selected in the picture below are somewhat standard.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-06.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-06.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-06.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-06.jpg)
 
 Click _OK_ button to generate the drill file.  Click _Close_ in the **Plot** window to close.  You are done creating Gerber files for PCB manufacturing.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-07.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-07.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-07.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-07.jpg)
 
 ## Checking Gerber Files for Correctness ##
 
 Start **Gerber Viewer**:
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_GerbView.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Start_GerbView.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_GerbView.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Start_GerbView.jpg)
 
 Select _Load Gerber File_ from the _File_ menu:
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-08.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-08.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-08.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-08.jpg)
 
 You can now use your mouse wheel to zoom in and out and examine your Gerber file.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-09.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-09.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-09.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-09.jpg)
 
 For easier examination, it helps to remove the white dcode markers.  Select _Colors_ from the _Preferences_ menu:
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-10.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-10.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-10.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-10.jpg)
 
 Deselect _Grid_ and _D codes id._ checkboxes and click OK.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-11.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-11.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-11.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-11.jpg)
 
 Your Gerber files will now be more readable.  Examine all of them carefully to make sure they describe your intended design.
 
-> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-12.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Create_Gerbers-12.jpg)
+> ![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-12.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Create_Gerbers-12.jpg)

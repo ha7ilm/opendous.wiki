@@ -7,7 +7,7 @@ Design files are available in [Open Formats](http://en.wikipedia.org/wiki/Open_f
 You can [browse](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/BioSensorPlatform) the design files or get the latest copy using [Subversion](http://en.wikipedia.org/wiki/Subversion_(software)):
 
 ```
-svn checkout http://opendous.googlecode.com/svn/trunk/Current_Designs/BioSensorPlatform/ opendous-BioSensorPlatform
+svn checkout https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/ opendous-BioSensorPlatform
 ```
 
 ## Design ##
@@ -17,28 +17,28 @@ The design uses powered electrodes connected with [SATA](http://en.wikipedia.org
 ![http://opennect.googlecode.com/svn/trunk/Documentation/Opennect-Analog-ADC-Differential_Pinout.jpg](http://opennect.googlecode.com/svn/trunk/Documentation/Opennect-Analog-ADC-Differential_Pinout.jpg)
 
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/BioSensorPlatform-Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/BioSensorPlatform/BioSensorPlatform-Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/BioSensorPlatform-Picture.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/BioSensorPlatform-Picture.jpg)
 
 ### Non-Contact Capacitive Electrode Example using OpAmp ###
 
 During exploration of non-contact electrodes the [OpenLoop](http://sites.google.com/site/openloopproject/) project pointed me towards [this article](http://www.isn.ucsd.edu/pubs/wh2010.pdf).  Based on those ideas the following amplified opamp-based electrode was designed:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-OpAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-OpAmp-Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-OpAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-OpAmp-Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-OpAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-OpAmp-Picture.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-OpAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-OpAmp-Picture.jpg)
 
 ### Non-Contact Capacitive Electrode Example using InAmp ###
 
 [The better the data the better the results](http://en.wikipedia.org/wiki/Garbage_in,_garbage_out) so exploration of classic [instrumentation amplifier](http://en.wikipedia.org/wiki/Instrumentation_amplifier) electrodes is ongoing.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-InAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-InAmp-Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-InAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-InAmp-Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-InAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-InAmp-Picture.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-Amplified-InAmp/BioSensorPlatform-Electrode-Capacitive-Amplified-InAmp-Picture.jpg)
 
 ### Non-Contact Capacitive Electrode Leg Driver ###
 
 To improve common-mode interference a [right leg driver](http://en.wikipedia.org/wiki/Driven_right_leg_circuit) circuit is required although for EEG this is usually placed on the neck.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-DRL-RLD/BioSensorPlatform-Electrode-Capacitive-DRL-RLD-Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/BioSensorPlatform/Electrode-Capacitive-DRL-RLD/BioSensorPlatform-Electrode-Capacitive-DRL-RLD-Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-DRL-RLD/BioSensorPlatform-Electrode-Capacitive-DRL-RLD-Picture.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Capacitive-DRL-RLD/BioSensorPlatform-Electrode-Capacitive-DRL-RLD-Picture.jpg)
 
 ### Non-Contact Capacitive Electrode ###
 
 A direct connection to the ADC is also useful.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Contact/BioSensorPlatform-Electrode-Contact-Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/BioSensorPlatform/Electrode-Contact/BioSensorPlatform-Electrode-Contact-Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Contact/BioSensorPlatform-Electrode-Contact-Picture.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/BioSensorPlatform/Electrode-Contact/BioSensorPlatform-Electrode-Contact-Picture.jpg)

@@ -1,10 +1,10 @@
 **UPDATE IN PROGRESS**
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Noise_Source_Picture.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Noise_Source_Picture.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Noise_Source_Picture.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Noise_Source_Picture.jpg)
 
 The Noise Source is a basic [Avalanche](http://en.wikipedia.org/wiki/Avalanche_breakdown) [noise circuit](http://pdfserv.maximintegrated.com/en/an/AN3469.pdf).  A 5V to 12V [boost regulator](http://www.semtech.com/power-management/switching-regulators/sc4503/) is used to power a [Zener](http://en.wikipedia.org/wiki/Zener_diode#Uses) diode which use Avalanche breakdown above 6V.  The output is DC-blocked and amplified by about 40dB using two amplifiers.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Noise_Source_Schematic-Small.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Upconverter_Noise_Source_Schematic-Small.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Noise_Source_Schematic-Small.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Upconverter_Noise_Source_Schematic-Small.jpg)
 
 
 ## Populating Parts ##
@@ -19,7 +19,7 @@ The Noise Source is not fully populated on production boards.  To use it you wil
 1, 969102-0000-DA , SHUNT JUMPER 0.1in BLACK GOLD
 ```
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Upconverter_NoiseSource_Populating.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Upconverter_NoiseSource_Populating.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Upconverter_NoiseSource_Populating.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Upconverter_NoiseSource_Populating.jpg)
 
 These parts were omitted to reduce costs since a Noise Source isn't used in an Upconverter.  If you use a different amplifier than the MMG3H21NT1 you may need to [adjust the value](http://www.digikey.com/scripts/dksearch/dksus.dll?k=RC1206JR&vendor=0&mnonly=0&newproducts=0&ptm=0&fid=0&quantity=0&PV3=2&PV7=2&stock=1) of `R12` which is 1R0 (1.0 Ohm).  Refer to your amplifier's datasheet.  The amplifier supply voltage is 5V from the USB connector.
 

@@ -1,22 +1,22 @@
 # Draft #
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Empty.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-Empty.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Empty.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Empty.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Variable1.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-Variable1.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Variable1.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Variable1.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Variables.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-Variables.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Variables.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Variables.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-VariablesSummed.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-VariablesSummed.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-VariablesSummed.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-VariablesSummed.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PointerToVariablesSum.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-PointerToVariablesSum.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PointerToVariablesSum.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PointerToVariablesSum.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-ArrayContents.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-ArrayContents.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-ArrayContents.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-ArrayContents.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Port.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-Port.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Port.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-Port.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PortRead.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-PortRead.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PortRead.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PortRead.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PortReadSave.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/C_Memory_Tutorial-PortReadSave.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PortReadSave.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/C_Memory_Tutorial-PortReadSave.jpg)
 
 
 

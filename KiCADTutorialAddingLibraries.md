@@ -7,42 +7,42 @@ This quick tutorial is for an older version of `KiCad`.  The [KiCad](http://www.
 
 After starting or [opening](http://code.google.com/p/opendous/wiki/KiCADTutorialOpeningProjects) a project, run **EEschema**.  Select _Library_ from the _Preferences_ menu:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-01.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Symbol_Library-01.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-01.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-01.jpg)
 
 Click the _Add_ button to insert a new library:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-02.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Symbol_Library-02.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-02.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-02.jpg)
 
 Find `opendous.lib` in `/library/` directory where you extracted [KiCAD\_Libraries-?.zip](http://code.google.com/p/opendous/downloads/list).
 
 Click _Save Cfg_ to save the configuration file for the current project:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-03.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Symbol_Library-03.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-03.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-03.jpg)
 
 The library contents will now be available to your project.  Check by opening the _Library Browser_
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-04.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Symbol_Library-04.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-04.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-04.jpg)
 
 And browse the new library contents:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-05.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Symbol_Library-05.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-05.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Symbol_Library-05.jpg)
 
 
 ## Adding Layout Footprint Libraries ##
 
 After starting or [opening](http://code.google.com/p/opendous/wiki/KiCADTutorialOpeningProjects) a project, run **PCBnew**.  Select _Library_ from the _Preferences_ menu:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-01.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Module_Library-01.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-01.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-01.jpg)
 
 Click the _Add_ button to insert a new library:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-02.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Module_Library-02.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-02.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-02.jpg)
 
 Find `opendous.mod` in `/modules/` directory where you extracted [KiCAD\_Libraries-?.zip](http://code.google.com/p/opendous/downloads/list).
 
 The library contents will now be available to your project when running _CVPCB_, the schematic symbol to module linker.  Click _Save Cfg_ to save the configuration file for the current project:
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-03.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/KiCAD_Add_Module_Library-03.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-03.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/KiCAD_Add_Module_Library-03.jpg)
 
 
 ## Next ##

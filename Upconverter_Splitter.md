@@ -2,20 +2,20 @@ The following are the technical results of testing an inexpensive [Monoprice VHF
 
 Input to output with second output connected to 50 ohm load.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter-VNWA_Testing-IN-OUT-2ndOUT-50ohmLoad.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter-VNWA_Testing-IN-OUT-2ndOUT-50ohmLoad.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter-VNWA_Testing-IN-OUT-2ndOUT-50ohmLoad.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter-VNWA_Testing-IN-OUT-2ndOUT-50ohmLoad.jpg)
 
-[Low-frequency sweep](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-50ohmLoad_0.001-to-1MHz.s2p) for input to output with second output connected to 50 ohm load.
+[Low-frequency sweep](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-50ohmLoad_0.001-to-1MHz.s2p) for input to output with second output connected to 50 ohm load.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-50ohmLoad_0.001-to-1MHz.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-50ohmLoad_0.001-to-1MHz.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-50ohmLoad_0.001-to-1MHz.png](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-50ohmLoad_0.001-to-1MHz.png)
 
-[Low-frequency sweep](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-Open_0.001-to-1MHz.s2p) for input to output with second output open.
+[Low-frequency sweep](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-Open_0.001-to-1MHz.s2p) for input to output with second output open.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-Open_0.001-to-1MHz.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-Open_0.001-to-1MHz.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-Open_0.001-to-1MHz.png](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT-Open_0.001-to-1MHz.png)
 
-[5-2400MHz sweep](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_50ohmLoad.s2p) for input to output with second output connected to 50 ohm load.
+[5-2400MHz sweep](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_50ohmLoad.s2p) for input to output with second output connected to 50 ohm load.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_50ohmLoad.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_50ohmLoad.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_50ohmLoad.png](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_50ohmLoad.png)
 
-[5-2400MHz sweep](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_Open.s2p) for input to output with second output open.
+[5-2400MHz sweep](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_Open.s2p) for input to output with second output open.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_Open.png](http://opendous.googlecode.com/svn/trunk/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_Open.png)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_Open.png](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Upconverter/Monoprice_5-2400MHz_2-Way_Splitter_2ndOUT_Open.png)

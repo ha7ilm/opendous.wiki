@@ -1,4 +1,4 @@
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Opendous_FT2232H_JTAG/Opendous_FT2232H_JTAG_Picture_Small.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/Opendous_FT2232H_JTAG/Opendous_FT2232H_JTAG_Picture_Small.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Opendous_FT2232H_JTAG/Opendous_FT2232H_JTAG_Picture_Small.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/Opendous_FT2232H_JTAG/Opendous_FT2232H_JTAG_Picture_Small.jpg)
 
 This is a DIY project with design files available in [SVN](http://code.google.com/p/opendous/source/browse/trunk/Current_Designs/Opendous_FT2232H_JTAG).  The design is 8mil/8mil trace/clearnace with minimum 20mil vias for cheap PCB fabrication.  PCBs of this design can be purchased at cost through [BatchPCB](http://batchpcb.com/index.php/Products/44280).  The smallest component is 0805 to ease prototyping.  A manufacturing tutorial will be posted at some point in the future.
 

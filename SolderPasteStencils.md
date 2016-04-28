@@ -6,7 +6,7 @@ The quality and precision of the resulting stencils is good enough to prototype 
 
 I would not recommend buying a Cricut just to create Solder Paste Stencils.  If, however, you have a friend or relative who owns one, or find a Cricut on sale or at a Garage Sale, then buying [Sure-Cuts-A-Lot](http://www.craftedge.com/products/) software will turn a Cricut into a very useful device.  Functionality will then be similar to something like a low-end vinyl/craft cutter such as the [Craft Robo](http://www.graphteccorp.com/craftrobo/about.html).
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil.jpg)
 
 A version of this tutorial is also available on [Instructables.com](http://www.instructables.com/id/Create_Solder_Paste_Stencils_with_Cricut/).
 
@@ -36,45 +36,45 @@ It may take some trial-and-error to create decent solder paste stencils as the C
 
 You need accurate dimensions of your PCB stencil for later.  Use your PCB layout software's distance tool to determine the distance between the outermost component pads.  Not the size of the PCB, but the distance between outermost pad edges.  In the example below, the PCB has a width of 2.3" but the edge to edge pad distance is 2.142".
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Dimensions.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_Dimensions.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Dimensions.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Dimensions.jpg)
 
 
 # Creating Gerber Files #
 
 Plot your PCB layout's Solder Paste stencil Gerber.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Plot_Gerber.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_Plot_Gerber.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Plot_Gerber.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Plot_Gerber.jpg)
 
 
 # Convert Gerber File to SVG #
 
 Open your Gerber file in [Gerber Viewer](http://gerbv.sourceforge.net/).
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Open_Gerber.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_Open_Gerber.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Open_Gerber.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Open_Gerber.jpg)
 
 Export the file in SVG format.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Gerber_Export_as_SVG.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_Gerber_Export_as_SVG.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Gerber_Export_as_SVG.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Gerber_Export_as_SVG.jpg)
 
 
 # Cutting out the Solder Paste Stencil #
 
 Import the SVG file into [Sure-Cuts-A-Lot](http://www.craftedge.com/products/).
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Import_SVG.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_SureCut_Import_SVG.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Import_SVG.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Import_SVG.jpg)
 
 Click _"Keep Proportions"_ in the **Properties** Window and set the stencil's width to the value you noted earlier.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Resize.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_SureCut_Resize.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Resize.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Resize.jpg)
 
 Take a sheet of transparency film and cut it to the size of the Cricut's cutting mat.  Insert the cutting pad and press the _Load Paper_ button.
 Set the Cricut's _Pressure_ wheel to _High_, the _Speed_ wheel to _High_ or _Medium_, and the cutting blade depth to 5 or 6.  Detailed instructions can be found in the Cricut's manual.  Some trial-and-error is required here.  Speed and pressure may change the precision of the cuts, and larger cutting blade depth speeds up how quickly you will need to replace the cutting mat.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Cricut.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_Cricut.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Cricut.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_Cricut.jpg)
 
 Cut the design.
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Cut_Design.jpg](http://opendous.googlecode.com/svn/trunk/Pictures/Stencil_SureCut_Cut_Design.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Cut_Design.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Pictures/Stencil_SureCut_Cut_Design.jpg)
 
 
 # What Next? #

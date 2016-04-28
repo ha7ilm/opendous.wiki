@@ -4,22 +4,22 @@ This adaptor has multiple overlapping footprints for any occasion: up to 28 pin 
 
 A PCB of this design can be purchased at cost through [BatchPCB](http://batchpcb.com/index.php/Products/44123).
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-Top.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-Top.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-Top.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-Top.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-Bottom.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-Bottom.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-Bottom.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-Bottom.jpg)
 
 ## Usage Examples ##
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample1.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample1.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample1.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample1.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample2.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample2.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample2.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample2.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample3.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample3.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample3.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample3.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample4.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample4.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample4.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample4.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample5.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample5.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample5.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample5.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample6.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample6.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample6.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample6.jpg)
 
-![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample7.jpg](http://opendous.googlecode.com/svn/trunk/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample7.jpg)
+![https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample7.jpg](https://raw.githubusercontent.com/ha7ilm/opendous/master/Current_Designs/MultiAdaptor/MultiAdaptor-UsageExample7.jpg)
